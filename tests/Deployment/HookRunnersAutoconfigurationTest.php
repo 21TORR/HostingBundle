@@ -41,6 +41,7 @@ final class HookRunnersAutoconfigurationTest extends TestCase
 				BuildHookInterface::class,
 				DeployContainerHookInterface::class,
 				DeployAppHookInterface::class,
+				// @phpstan-ignore classConstant.deprecatedInterface (tests the BC layer of the deprecated interface)
 				DeployHookInterface::class,
 			] as $interface
 		)

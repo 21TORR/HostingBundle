@@ -50,6 +50,7 @@ final class HookRunnersTest extends TestCase
 			"#^Since 21torr/hosting 4\\.2\\.1: Using 'deploy hooks' is deprecated, use 'DeployContainerHook' instead\\. Used in '.*'$#",
 		);
 
+		// @phpstan-ignore classConstant.deprecatedInterface (tests the BC layer of the deprecated interface)
 		$hook = $this->createMock(DeployHookInterface::class);
 		$hook
 			->expects(self::once())
@@ -72,6 +73,7 @@ final class HookRunnersTest extends TestCase
 			"#^Since 21torr/hosting 4\\.2\\.1: Using 'deploy hooks' is deprecated, use 'DeployContainerHook' instead\\.#",
 		);
 
+		// @phpstan-ignore classConstant.deprecatedInterface (tests the BC layer of the deprecated interface)
 		$legacyHook = $this->createMock(DeployHookInterface::class);
 		$legacyHook->method("getLabel")->willReturn("legacy hook");
 		$legacyHook
