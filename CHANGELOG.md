@@ -1,3 +1,9 @@
+4.5.1
+=====
+
+* (improvement) Require PHP 8.6+.
+
+
 4.5.0
 =====
 
